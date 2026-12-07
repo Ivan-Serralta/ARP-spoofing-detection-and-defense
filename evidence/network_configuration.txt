@@ -1,0 +1,30 @@
+===== arp-victim =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+lan0@if5         UP             10.77.0.10/24 fe80::ff:fe00:10/64 
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+lan0@if5         UP             02:00:00:00:00:10 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+10.77.0.0/24 dev lan0 proto kernel scope link src 10.77.0.10 
+198.51.100.0/24 via 10.77.0.1 dev lan0 
+===== arp-attacker =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+lan0@if7         UP             10.77.0.20/24 fe80::ff:fe00:20/64 
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+lan0@if7         UP             02:00:00:00:00:20 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+10.77.0.0/24 dev lan0 proto kernel scope link src 10.77.0.20 
+198.51.100.0/24 via 10.77.0.1 dev lan0 
+===== arp-gateway =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+lan0@if9         UP             10.77.0.1/24 fe80::ff:fe00:1/64 
+wan0@if10        UP             198.51.100.1/24 fe80::ff:fe00:101/64 
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+lan0@if9         UP             02:00:00:00:00:01 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+wan0@if10        UP             02:00:00:00:01:01 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+10.77.0.0/24 dev lan0 proto kernel scope link src 10.77.0.1 
+198.51.100.0/24 dev wan0 proto kernel scope link src 198.51.100.1 
+===== arp-server =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+wan0@if11        UP             198.51.100.10/24 fe80::ff:fe00:110/64 
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+wan0@if11        UP             02:00:00:00:01:10 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+10.77.0.0/24 via 198.51.100.1 dev wan0 
+198.51.100.0/24 dev wan0 proto kernel scope link src 198.51.100.10 

@@ -1,0 +1,1264 @@
+ARP Security Monitor Started
+Monitoring interface: lan0
+Waiting for ARP packets...
+Press Ctrl+C to stop.
+
+[01:03:47] VALID: 10.77.0.10 -> 02:00:00:00:00:10
+[01:03:47] VALID: 10.77.0.1 -> 02:00:00:00:00:01
+[01:03:52] VALID: 10.77.0.1 -> 02:00:00:00:00:01
+[01:03:52] VALID: 10.77.0.10 -> 02:00:00:00:00:10
+
+==============================
+[01:08:00] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 1
+==============================
+
+==============================
+[01:08:01] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 2
+==============================
+
+==============================
+[01:08:02] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 3
+==============================
+
+==============================
+[01:08:03] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 4
+==============================
+
+==============================
+[01:08:04] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 5
+==============================
+
+==============================
+[01:08:05] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 6
+==============================
+
+==============================
+[01:08:06] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 7
+==============================
+
+==============================
+[01:08:07] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 8
+==============================
+
+==============================
+[01:08:08] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 9
+==============================
+
+==============================
+[01:08:09] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 10
+==============================
+
+==============================
+[01:08:10] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 11
+==============================
+
+==============================
+[01:08:11] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 12
+==============================
+
+==============================
+[01:08:12] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 13
+==============================
+
+==============================
+[01:08:13] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 14
+==============================
+
+==============================
+[01:08:14] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 15
+==============================
+
+==============================
+[01:08:15] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 16
+==============================
+
+==============================
+[01:08:16] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 17
+==============================
+
+==============================
+[01:08:17] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 18
+==============================
+
+==============================
+[01:08:18] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 19
+==============================
+
+==============================
+[01:08:19] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 20
+==============================
+
+==============================
+[01:08:20] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 21
+==============================
+
+==============================
+[01:08:21] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 22
+==============================
+
+==============================
+[01:08:22] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 23
+==============================
+
+==============================
+[01:08:23] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 24
+==============================
+
+==============================
+[01:08:24] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 25
+==============================
+
+==============================
+[01:08:25] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 26
+==============================
+
+==============================
+[01:08:26] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 27
+==============================
+
+==============================
+[01:08:27] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 28
+==============================
+
+==============================
+[01:08:29] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 29
+==============================
+
+==============================
+[01:08:30] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 30
+==============================
+
+==============================
+[01:08:31] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 31
+==============================
+
+==============================
+[01:08:32] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 32
+==============================
+
+==============================
+[01:08:33] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 33
+==============================
+
+==============================
+[01:08:34] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 34
+==============================
+
+==============================
+[01:08:35] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 35
+==============================
+
+==============================
+[01:08:36] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 36
+==============================
+
+==============================
+[01:08:37] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 37
+==============================
+
+==============================
+[01:08:38] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 38
+==============================
+
+==============================
+[01:08:39] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 39
+==============================
+
+==============================
+[01:08:40] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 40
+==============================
+
+==============================
+[01:08:41] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 41
+==============================
+
+==============================
+[01:08:42] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 42
+==============================
+
+==============================
+[01:08:43] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 43
+==============================
+
+==============================
+[01:08:44] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 44
+==============================
+
+==============================
+[01:08:45] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 45
+==============================
+
+==============================
+[01:08:46] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 46
+==============================
+
+==============================
+[01:08:47] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 47
+==============================
+
+==============================
+[01:08:48] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 48
+==============================
+
+==============================
+[01:08:49] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 49
+==============================
+
+==============================
+[01:08:50] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 50
+==============================
+
+==============================
+[01:08:51] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 51
+==============================
+
+==============================
+[01:08:52] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 52
+==============================
+
+==============================
+[01:08:53] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 53
+==============================
+
+==============================
+[01:08:54] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 54
+==============================
+
+==============================
+[01:08:55] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 55
+==============================
+
+==============================
+[01:08:56] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 56
+==============================
+
+==============================
+[01:08:57] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 57
+==============================
+
+==============================
+[01:08:59] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 58
+==============================
+
+==============================
+[01:09:00] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 59
+==============================
+
+==============================
+[01:09:01] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 60
+==============================
+
+==============================
+[01:09:02] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 61
+==============================
+
+==============================
+[01:09:03] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 62
+==============================
+
+==============================
+[01:09:04] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 63
+==============================
+
+==============================
+[01:09:05] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 64
+==============================
+
+==============================
+[01:09:06] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 65
+==============================
+
+==============================
+[01:09:07] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 66
+==============================
+
+==============================
+[01:09:08] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 67
+==============================
+
+==============================
+[01:09:09] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 68
+==============================
+
+==============================
+[01:09:10] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 69
+==============================
+
+==============================
+[01:09:11] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 70
+==============================
+
+==============================
+[01:09:12] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 71
+==============================
+
+==============================
+[01:09:13] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 72
+==============================
+
+==============================
+[01:09:14] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 73
+==============================
+
+==============================
+[01:09:15] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 74
+==============================
+
+==============================
+[01:09:16] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 75
+==============================
+
+==============================
+[01:09:17] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 76
+==============================
+
+==============================
+[01:09:18] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 77
+==============================
+
+==============================
+[01:09:19] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 78
+==============================
+
+==============================
+[01:09:20] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 79
+==============================
+
+==============================
+[01:09:21] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 80
+==============================
+
+==============================
+[01:09:22] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 81
+==============================
+
+==============================
+[01:09:23] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 82
+==============================
+
+==============================
+[01:09:24] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 83
+==============================
+
+==============================
+[01:09:25] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 84
+==============================
+
+==============================
+[01:09:26] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 85
+==============================
+
+==============================
+[01:09:27] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 86
+==============================
+
+==============================
+[01:09:28] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 87
+==============================
+
+==============================
+[01:09:29] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 88
+==============================
+
+==============================
+[01:09:30] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 89
+==============================
+
+==============================
+[01:09:31] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 90
+==============================
+[01:16:48] VALID: 10.77.0.1 -> 02:00:00:00:00:01
+[01:16:48] VALID: 10.77.0.10 -> 02:00:00:00:00:10
+
+==============================
+[01:17:38] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 91
+==============================
+
+==============================
+[01:17:39] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 92
+==============================
+
+==============================
+[01:17:40] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 93
+==============================
+
+==============================
+[01:17:41] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 94
+==============================
+
+==============================
+[01:17:42] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 95
+==============================
+
+==============================
+[01:17:43] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 96
+==============================
+
+==============================
+[01:17:44] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 97
+==============================
+
+==============================
+[01:17:45] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 98
+==============================
+
+==============================
+[01:17:46] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 99
+==============================
+
+==============================
+[01:17:47] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 100
+==============================
+
+==============================
+[01:17:48] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 101
+==============================
+
+==============================
+[01:17:49] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 102
+==============================
+
+==============================
+[01:17:50] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 103
+==============================
+
+==============================
+[01:17:51] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 104
+==============================
+
+==============================
+[01:17:52] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 105
+==============================
+
+==============================
+[01:17:53] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 106
+==============================
+
+==============================
+[01:17:54] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 107
+==============================
+
+==============================
+[01:17:55] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 108
+==============================
+
+==============================
+[01:17:56] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 109
+==============================
+
+==============================
+[01:17:57] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 110
+==============================
+
+==============================
+[01:17:58] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 111
+==============================
+
+==============================
+[01:17:59] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 112
+==============================
+
+==============================
+[01:18:00] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 113
+==============================
+
+==============================
+[01:18:01] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 114
+==============================
+
+==============================
+[01:18:03] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 115
+==============================
+
+==============================
+[01:18:04] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 116
+==============================
+
+==============================
+[01:18:05] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 117
+==============================
+
+==============================
+[01:18:06] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 118
+==============================
+
+==============================
+[01:18:07] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 119
+==============================
+
+==============================
+[01:18:08] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 120
+==============================
+
+==============================
+[01:18:09] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 121
+==============================
+
+==============================
+[01:18:10] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 122
+==============================
+[01:18:10] VALID: 10.77.0.1 -> 02:00:00:00:00:01
+[01:18:10] VALID: 10.77.0.10 -> 02:00:00:00:00:10
+
+==============================
+[01:18:11] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 123
+==============================
+
+==============================
+[01:18:12] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 124
+==============================
+
+==============================
+[01:18:13] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 125
+==============================
+
+==============================
+[01:18:14] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 126
+==============================
+
+==============================
+[01:18:15] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 127
+==============================
+
+==============================
+[01:18:16] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 128
+==============================
+
+==============================
+[01:18:17] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 129
+==============================
+
+==============================
+[01:18:18] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 130
+==============================
+
+==============================
+[01:18:19] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 131
+==============================
+
+==============================
+[01:18:20] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 132
+==============================
+
+==============================
+[01:18:21] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 133
+==============================
+
+==============================
+[01:18:22] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 134
+==============================
+
+==============================
+[01:18:23] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 135
+==============================
+
+==============================
+[01:18:24] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 136
+==============================
+
+==============================
+[01:18:25] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 137
+==============================
+
+==============================
+[01:18:26] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 138
+==============================
+
+==============================
+[01:18:27] SECURITY ALERT
+Suspicious ARP mapping detected!
+Claimed IP:   10.77.0.1
+Expected MAC: 02:00:00:00:00:01
+Received MAC: 02:00:00:00:00:20
+Total alerts: 139
+==============================
