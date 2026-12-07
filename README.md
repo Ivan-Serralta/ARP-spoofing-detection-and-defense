@@ -11,8 +11,11 @@ sudo bash setup.sh
 
 Testing-
 Connectivity:
+
 sudo ip netns exec arp-victim ping -c 4 198.51.100.10
+
 Security Monitor on seperate terminal:
+
 sudo ip netns exec arp-victim python3 arp_detector.py
 
 Cleanup-
